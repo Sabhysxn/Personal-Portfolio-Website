@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio Website - Web Developer & Designer">
+    <title>Professional Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">Port<span>folio</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        <div class="hero-content">
+            <img src = "My Photoes/WhatsApp Image 2025-11-27 at 19.49.02_6ddfea27.jpg" alt="Sabhy Saxena" class = "profile-img"/>
+            <h1>Hi, I'm <span class="typing-text"></span></h1>
+            <p>Full Stack Developer </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <a href="https://drive.google.com/file/d/1jdCRZaGFLXt8HU75026lKcp_ifh__KX3/view?usp=drivesdk" class="btn btn-secondary">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="My Photoes/WhatsApp Image 2025-09-17 at 19.36.19_b112e5ea.jpg" alt="Profile Picture">
+            </div>
+            <div class="about-text">
+                <h3>I'm a Professional Developer</h3>
+                <p>
+                    I'm a passionate full-stack developer with expertise in creating beautiful, 
+                    functional, and user-centered digital experiences. With years of experience 
+                    in web development, I bring ideas to life through clean code and innovative solutions.
+                </p>
+                <p>
+                    My approach combines technical expertise with creative problem-solving to deliver 
+                    exceptional results. I specialize in modern web technologies and stay updated with 
+                    the latest industry trends to provide cutting-edge solutions.
+                </p>
+                
+                <div class="personal-info">
+                    <div class="info-item">
+                        <i class="fas fa-calendar"></i>
+                        <span><strong>Age:</strong> 19 Years</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span><strong>Location:</strong> Kanpur, Uttar Pradesh, India</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span><strong>Email:</strong> sabhysaxena9368@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-briefcase"></i>
+                        <span><strong>Freelance:</strong> Available</span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/17HF568p93/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Sabhysxna" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/sabhy-saxena-00206b309" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Sabhysxn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/sabhyysxn__?igsh=amdwZTBlYmJ3OWJ0" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" data-target="2027">0</div>
+                <div class="stat-label">Bachelor of Computer Application (BCA)</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="2024">0</div>
+                <div class="stat-label">Intermediate</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="2022">0</div>
+                <div class="stat-label">High School</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fab fa-html5"></i>
+                        HTML5
+                    </span>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 95%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fab fa-css3-alt"></i>
+                        CSS3
+                    </span>
+                    <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fab fa-js"></i>
+                        JavaScript
+                    </span>
+                    <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fab fa-react"></i>
+                        React.js
+                    </span>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 80%"></div>
+                </div>
+            </div>
+
+             <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fa-brands fa-bootstrap"></i>
+                        Bootstrap
+                    </span>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fab fa-node"></i>
+                        Node.js
+                    </span>
+                    <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 75%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                       <i class="fa-solid fa-brain"></i>
+                        Data Structures & Algorithms
+                    </span>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 80%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fa-brands fa-cuttlefish"></i>
+                        C
+                    </span>
+                    <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 90%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                       <i class="fas fa-code"></i>
+                        C++
+                    </span>
+                    <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 75%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fa-brands fa-java"></i>
+                        Java
+                    </span>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 80%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fa-brands fa-python"></i>
+                        Python
+                    </span>
+                    <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 85%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span class="skill-name">
+                        <i class="fas fa-database"></i>
+                        Database 
+                    </span>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--progress: 80%"></div>
+                </div>
+            </div>
+           
+        </div>
+
+        
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Web Development</h3>
+                <p>
+                    Creating responsive and dynamic websites using modern technologies. 
+                    From simple landing pages to complex web applications.
+                </p>
+                <button class="btn btn-primary">Learn More</button>
+            </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <img src="Projects Pictures/Screenshot 2026-04-26 231804.png" alt="Personal Portfolio">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary" onclick="openModal('Personal Website', 'Designed and developed a responsive personal portfolio to showcase projects, skills and achievements.')">View Details</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Personal Portfolio Website</h3>
+                    <div class="project-tags">
+                        <span class="tag">HTMl</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Javascript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="app">
+                <div class="project-image">
+                    <img src="Projects Pictures/Screenshot 2026-04-26 233927.png" alt="CPU Scheduling Algorithm Simulator">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary" onclick="openModal('CPU Scheduling Algorithm Simulator', 'Developed a simulator to demonstrate CPU scheduling algorithms such as FCFS, SJF and Round Robin.')">View Details</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>CPU Scheduling Algorithm Simulator</h3>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Javascript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="design">
+                <div class="project-image">
+                    <img src="Projects Pictures/Screenshot 2026-04-26 235104.png" alt="All-in-one Personal Tracker">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary" onclick="openModal('All-in-one Personal Tracker', 'Developed an all in one tracker application to manage expenses,habits and tasks efficiently.')">View Details</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>ALL-IN-ONE personal tracker</h3>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Javasript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <h2 class="section-title">My Certifications</h2>
+        <div class="certs-grid">
+            <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-cubes"></i></div>
+                <h3 class="cert-title">Course on Computer Concept (CCC)</h3>
+                <p class="cert-meta">NIELIT (National Institute of Electronics & Information Technology) • Issued Sep 2023</p>
+                <p>Basic Computer Concepts, MS Office, Internet, File Management.</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">Computer Basics</span>
+                    <span class="tag">MS Office</span>
+                    <span class="tag">Digital Literacy</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/ccc.png" class="btn btn-secondary" aria-label="Verify CKAD Certification">Verify</a>
+                </div>
+            </article>
+
+            <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-code"></i></div>
+                <h3 class="cert-title">Oracle Cloud Infrastructure 2025 - Certified Data Science Professional</h3>
+                <p class="cert-meta">Oracle University • Issued Oct 2025</p>
+                <p>Cloud Data Science, OCI Services, Machine Learning, Data Pipelines.</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">OCI</span>
+                    <span class="tag">Data Science</span>
+                    <span class="tag">ML</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/oracle.png" class="btn btn-secondary" aria-label="Verify Oracle Java OCA">Verify</a>
+                </div>
+            </article>
+
+            <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <h3 class="cert-title">Operating System and You: Becoming a Power User</h3>
+                <p class="cert-meta">Google(via Coursera) • Issued Jul 2025</p>
+                <p>Operating Systems, System Administration, Linux/Windows Basics, Power User Tools.</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">OS</span>
+                    <span class="tag">SysAdmin</span>
+                    <span class="tag">Power User</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/Google OS.png" class="btn btn-secondary" aria-label="Verify Google Data Analytics Certificate">Verify</a>
+                </div>
+            </article>
+
+
+            <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-award"></i></div>
+                <h3 class="cert-title">Fundamentals of Generative AI for beginner</h3>
+                <p class="cert-meta">Amazon Web Services (via Coursera) • Issued Aug 2025</p>
+                <p>Covered Generative AI basics, modal types, responsible AI, and hands-on cloud concepts.</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">AWS</span>
+                    <span class="tag">Cloud</span>
+                    <span class="tag">Foundations</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/aws.png" class="btn btn-secondary" aria-label="Verify AWS Certified Cloud Practitioner">Verify</a>
+                </div>
+            </article>
+
+
+            <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3 class="cert-title">GenAI Powered Data Analytics- Job Simulation</h3>
+                <p class="cert-meta">TATA (via Forage) • Issued Oct 2025</p>
+                <p>GenAI, Data Analytics, Prompt Engineering, AI-Driven Decision Making.</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">GenAI</span>
+                    <span class="tag">Prompt Engineering</span>
+                    <span class="tag">Data Analytics</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/tata.png" class="btn btn-secondary" aria-label="Verify Meta Front-End Developer Certificate">Verify</a>
+                </div>
+            </article>
+        
+
+            <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-cloud"></i></div>
+                <h3 class="cert-title">Introduction to Networking and Cloud Computing</h3>
+                <p class="cert-meta">Microsoft (via Coursera) • Issued Jul 2025</p>
+                <p>Networking Basics, Cloud Computing, Virtualization, Network Security</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">Networking</span>
+                    <span class="tag">Cloud Computing</span>
+                    <span class="tag">Network Security</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/microsoft.png" class="btn btn-secondary" aria-label="Verify Azure Fundamentals">Verify</a>
+                </div>
+            </article>
+
+            
+
+            <!-- <article class="cert-card reveal">
+                <div class="cert-icon"><i class="fas fa-users"></i></div>
+                <h3 class="cert-title">Diploma in Office Automation & Publishing (DOAP) </h3>
+                <p class="cert-meta">Rajeev Gandhi Computer Saksharta Mission • Issued Jul 2023</p>
+                <p>MS Office, Tally, Typing & Formatting, Data Entry, Office Automation Tools .</p>
+                <div class="project-tags" style="margin-top: 1rem;">
+                    <span class="tag">MS Office</span>
+                    <span class="tag">Data Entry</span>
+                    <span class="tag">Office Automation</span>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <a href="Certificates/doap.png" class="btn btn-secondary" aria-label="Verify Scrum Master Certified">Verify</a>
+                </div>
+            </article> -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+91 9411015753</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>sabhysaxena9368@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Kanpur, Uttar Pradesh, India</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <i class="fas fa-map-marked-alt" style="font-size: 3rem; color: var(--primary-color);"></i>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message">Please enter a valid email</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" required>
+                    <span class="error-message">Please enter a subject</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <span class="error-message">Please enter your message</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>
+                    Professional full-stack developer creating amazing digital experiences 
+                    with modern technologies and creative solutions.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/17HF568p93/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Sabhysxna" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/sabhy-saxena-00206b309" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Sabhysxn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/sabhyysxn__?igsh=amdwZTBlYmJ3OWJ0" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Consulting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +91 9411015753</li>
+                    <li><i class="fas fa-envelope"></i> sabhysaxena9368@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Kanpur, Uttar Pradesh, India</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Portfolio. All rights reserved. Designed with <i class="fas fa-heart" style="color: var(--primary-color);"></i></p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+</body>
+</html>
